@@ -3,6 +3,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
+import { GithubIcon } from "@/components/ui/GithubIcon";
+import { LinkedinIcon } from "@/components/ui/LinkedinIcon";
+import { PORTFOLIO_DATA } from "@/data/portfolioData";
 
 interface NavLinkItem {
   name: string;
@@ -29,10 +32,10 @@ export function Navbar() {
   const progressBarRef = useRef<HTMLDivElement>(null);
   const progressTrackRef = useRef<HTMLDivElement>(null);
 
-  // Track scroll position to show sticky navigation after scrolling past hero
+  // Track scroll position to transition sticky navigation styling
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 180);
+      setScrolled(window.scrollY > 20);
     };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
@@ -138,13 +141,13 @@ export function Navbar() {
   return (
     <>
       {/* Sticky Top Header Container */}
-      <header className="fixed top-0 inset-x-0 z-50 pointer-events-none">
-        {/* Navigation Bar Content (fades in smoothly when scrolled down past hero) */}
+      <header className="fixed top-0 inset-x-0 z-50 pointer-events-auto">
+        {/* Navigation Bar Content */}
         <div
-          className={`transition-all duration-300 bg-[#000000]/95 backdrop-blur-md border-b border-white/[0.08] shadow-[0_4px_24px_rgba(0,0,0,0.8)] ${
+          className={`transition-all duration-300 ${
             scrolled
-              ? "opacity-100 translate-y-0 pointer-events-auto"
-              : "opacity-0 -translate-y-2 pointer-events-none"
+              ? "bg-[#000000]/95 backdrop-blur-md border-b border-white/[0.08] shadow-[0_4px_24px_rgba(0,0,0,0.8)]"
+              : "bg-[#000000]/70 backdrop-blur-sm border-b border-white/[0.04]"
           }`}
         >
           <div className="max-w-6xl mx-auto px-6 lg:px-12 h-16 sm:h-18 flex items-center justify-between">
@@ -157,26 +160,50 @@ export function Navbar() {
               Parvez Ahmed
             </Link>
 
-            {/* Desktop Navigation Links */}
-            <nav aria-label="Sticky Navigation" className="hidden md:flex items-center gap-6 lg:gap-8">
-              {NAV_LINKS.map((link) => {
-                const isActive = (link.id === "hero" && activeSection === "hero") || activeSection === link.id;
-                return (
-                  <a
-                    key={link.name}
-                    href={link.href}
-                    className={`text-xs sm:text-[13.5px] font-sans tracking-wide transition-colors duration-200 select-none font-medium ${
-                      isActive
-                        ? "text-[#D4AF37]"
-                        : "text-[#D4CDBC] hover:text-[#FAF8F5]"
-                    }`}
-                    aria-current={isActive ? "page" : undefined}
-                  >
-                    {link.name}
-                  </a>
-                );
-              })}
-            </nav>
+            {/* Desktop Navigation Links & Socials */}
+            <div className="hidden md:flex items-center gap-6 lg:gap-8">
+              <nav aria-label="Main Navigation" className="flex items-center gap-6 lg:gap-8">
+                {NAV_LINKS.map((link) => {
+                  const isActive = (link.id === "hero" && activeSection === "hero") || activeSection === link.id;
+                  return (
+                    <a
+                      key={link.name}
+                      href={link.href}
+                      className={`text-xs sm:text-[13.5px] font-sans tracking-wide transition-colors duration-200 select-none font-medium ${
+                        isActive
+                          ? "text-[#D4AF37]"
+                          : "text-[#D4CDBC] hover:text-[#FAF8F5]"
+                      }`}
+                      aria-current={isActive ? "page" : undefined}
+                    >
+                      {link.name}
+                    </a>
+                  );
+                })}
+              </nav>
+
+              {/* Social Profile Links */}
+              <div className="flex items-center gap-2 pl-3 border-l border-white/10">
+                <a
+                  href={PORTFOLIO_DATA.personal.linkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-1.5 rounded-full text-[#D4CDBC] hover:text-[#D4AF37] hover:bg-white/[0.05] transition-colors focus-visible:outline-2 focus-visible:outline-[#D4AF37]"
+                  aria-label="Visit my LinkedIn profile (opens in new tab)"
+                >
+                  <LinkedinIcon className="w-4 h-4" />
+                </a>
+                <a
+                  href={PORTFOLIO_DATA.personal.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-1.5 rounded-full text-[#D4CDBC] hover:text-[#D4AF37] hover:bg-white/[0.05] transition-colors focus-visible:outline-2 focus-visible:outline-[#D4AF37]"
+                  aria-label="Visit my GitHub profile (opens in new tab)"
+                >
+                  <GithubIcon className="w-4 h-4" />
+                </a>
+              </div>
+            </div>
 
             {/* Mobile Menu Toggle Button */}
             <div className="flex items-center md:hidden">
@@ -219,7 +246,7 @@ export function Navbar() {
       <div
         id="mobile-menu"
         className={`fixed inset-x-0 top-16 sm:top-18 z-40 md:hidden overflow-hidden transition-all duration-300 ease-out bg-[#000000]/98 border-b border-white/[0.08] backdrop-blur-xl ${
-          mobileMenuOpen ? "max-h-[400px] opacity-100 py-6 px-6 visible" : "max-h-0 opacity-0 p-0 invisible pointer-events-none"
+          mobileMenuOpen ? "max-h-[460px] opacity-100 py-6 px-6 visible" : "max-h-0 opacity-0 p-0 invisible pointer-events-none"
         }`}
         aria-hidden={!mobileMenuOpen}
       >
@@ -239,6 +266,30 @@ export function Navbar() {
               </a>
             );
           })}
+
+          {/* Mobile Social Links */}
+          <div className="pt-3 mt-2 border-t border-white/10 flex items-center gap-4">
+            <a
+              href={PORTFOLIO_DATA.personal.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-xs text-[#D4CDBC] hover:text-[#D4AF37] transition-colors py-1.5"
+              aria-label="Visit my LinkedIn profile (opens in new tab)"
+            >
+              <LinkedinIcon className="w-4 h-4" />
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href={PORTFOLIO_DATA.personal.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-xs text-[#D4CDBC] hover:text-[#D4AF37] transition-colors py-1.5"
+              aria-label="Visit my GitHub profile (opens in new tab)"
+            >
+              <GithubIcon className="w-4 h-4" />
+              <span>GitHub</span>
+            </a>
+          </div>
         </div>
       </div>
     </>

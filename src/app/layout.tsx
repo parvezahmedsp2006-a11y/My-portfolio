@@ -2,14 +2,16 @@ import type { Metadata, Viewport } from "next";
 import { Newsreader, Inter, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
+// Newsreader: hero name, main section headings, editorial titles
 const newsreader = Newsreader({
   subsets: ["latin"],
-  style: ["normal", "italic"],
   weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
   display: "swap",
   variable: "--font-newsreader",
 });
 
+// Inter: body text, paragraphs, navigation, buttons, cards, descriptions
 const inter = Inter({
   subsets: ["latin"],
   weight: ["400", "500", "600"],
@@ -17,6 +19,7 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
+// Geist Mono: dates, coordinates, technical labels, monospaced metadata
 const geistMono = Geist_Mono({
   subsets: ["latin"],
   weight: ["400", "500", "600"],

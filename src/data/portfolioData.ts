@@ -120,7 +120,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
     subheadline:
       "Undergraduate student in Geology & Mining with a keen interest in earth processes and modern web development. Building practical tools and working toward becoming a full-stack developer.",
     academicIntro:
-      "Undergraduate student in Geology & Mining, interested in hydrogeology, mineral resources, and GIS, who also builds educational web tools.",
+      "Undergraduate student in Geology & Mining, interested in earth sciences and building educational web tools.",
     department: "Department of Geology and Mining",
     institution: "University of Rajshahi",
     program: "B.Sc. (Hons.) in Geology and Mining",
