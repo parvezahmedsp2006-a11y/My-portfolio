@@ -66,7 +66,7 @@ export function Hero({ initialSlideIndex }: HeroProps = {}) {
             4. Philosophy quote in Newsreader italic (animated word-by-word)
             5. Action buttons (View Research & Projects + Download CV, touch-friendly min-h-[44px])
           */}
-          <div className="lg:col-span-7 flex flex-col items-start text-left z-10 order-2 mt-0">
+          <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left z-10 order-2 mt-0">
             {/* 1. Compact Academic Badge */}
             <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full border border-[#D4AF37]/35 bg-[#D4AF37]/[0.08] text-[#D4AF37] font-sans text-[10.5px] min-[360px]:text-[11px] sm:text-xs tracking-wider uppercase font-medium backdrop-blur-xs shadow-[0_2px_10px_rgba(0,0,0,0.5)] whitespace-nowrap">
               <span
@@ -95,7 +95,7 @@ export function Hero({ initialSlideIndex }: HeroProps = {}) {
             {/* 4. Philosophy Quote (Newsreader Italic with Word-by-Word Animation) */}
             <blockquote
               aria-label="Academic philosophy quote"
-              className="relative mt-3 sm:mt-4 max-w-xl border-l-2 border-[#D4AF37]/60 pl-3 sm:pl-4 py-0.5 sm:py-1 text-left backdrop-blur-2xs"
+              className="relative mt-3 sm:mt-4 max-w-xl lg:border-l-2 border-[#D4AF37]/60 lg:pl-3 sm:lg:pl-4 py-0.5 sm:py-1 text-center lg:text-left backdrop-blur-2xs"
             >
               <span className="sr-only">
                 “Every layer of the Earth tells a story worth discovering.”
@@ -119,7 +119,7 @@ export function Hero({ initialSlideIndex }: HeroProps = {}) {
             </blockquote>
 
             {/* 5. Hero CTA Action Buttons */}
-            <div className="flex flex-col min-[420px]:flex-row items-stretch min-[420px]:items-center justify-start gap-2.5 sm:gap-3.5 mt-4 sm:mt-6 w-full min-[420px]:w-auto">
+            <div className="flex flex-col min-[420px]:flex-row items-stretch min-[420px]:items-center justify-center lg:justify-start gap-2.5 sm:gap-3.5 mt-4 sm:mt-6 w-full lg:w-auto">
               <a
                 href="#research"
                 className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 min-h-[44px] rounded-full text-xs sm:text-sm font-sans font-semibold bg-[#D4AF37] text-black hover:bg-[#E5C378] transition-all duration-200 shadow-[0_4px_16px_rgba(212,175,55,0.25)] hover:shadow-[0_6px_22px_rgba(212,175,55,0.4)] hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline-2 focus-visible:outline-[#D4AF37]"
