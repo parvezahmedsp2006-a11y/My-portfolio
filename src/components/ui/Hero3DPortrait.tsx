@@ -97,7 +97,7 @@ export function Hero3DPortrait({
           ref={cardRef}
           onPointerMove={handlePointerMove}
           onPointerLeave={handlePointerLeave}
-          className="relative aspect-[3/4] w-full rounded-2xl sm:rounded-3xl p-1 sm:p-1.5 border border-[#D4AF37]/25 bg-gradient-to-b from-[#18140E]/80 to-[#0A0704]/90 backdrop-blur-xs transition-all duration-300 cursor-pointer group shadow-[0_16px_48px_rgba(0,0,0,0.9),0_0_28px_rgba(212,175,55,0.1)]"
+          className="relative aspect-[4/5] w-full rounded-2xl sm:rounded-3xl p-1 sm:p-1.5 border border-[#D4AF37]/25 bg-gradient-to-b from-[#111111]/90 to-[#0A0A0A]/95 backdrop-blur-xs transition-all duration-300 cursor-pointer group shadow-[0_16px_48px_rgba(0,0,0,0.9),0_0_28px_rgba(212,175,55,0.1)]"
           style={{
             transform: isReducedMotion
               ? "none"
@@ -109,32 +109,31 @@ export function Hero3DPortrait({
           }}
         >
           {/* 
-            Atmospheric Orange Sunset Ambient Glow:
-            Radiates softly behind the portrait, echoing the warm golden-orange backdrop of the artwork.
+            Atmospheric Glow:
+            Subtle dark-gold ambient light radiating behind the portrait.
           */}
           <div
-            className="absolute -inset-3 sm:-inset-5 rounded-3xl bg-gradient-to-tr from-[#D4AF37]/25 via-[#F58220]/25 to-amber-500/10 blur-xl sm:blur-2xl opacity-75 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none -z-10"
+            className="absolute -inset-3 sm:-inset-5 rounded-3xl bg-gradient-to-tr from-[#D4AF37]/20 via-[#C5A059]/15 to-[#996515]/10 blur-xl sm:blur-2xl opacity-70 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none -z-10"
             aria-hidden="true"
           />
 
           {/* Secondary deep focus shadow */}
           <div
-            className="absolute -inset-1 rounded-2xl sm:rounded-3xl bg-[#D4AF37]/15 blur-md opacity-60 group-hover:opacity-90 transition-opacity duration-500 pointer-events-none -z-10"
+            className="absolute -inset-1 rounded-2xl sm:rounded-3xl bg-[#D4AF37]/10 blur-md opacity-50 group-hover:opacity-80 transition-opacity duration-500 pointer-events-none -z-10"
             aria-hidden="true"
           />
 
           {/* 
-            Artwork Frame:
-            Preserves 100% of the original illustration, foliage silhouette, warm sunset backdrop, 
-            and lighting without destructive cropping or background stripping.
+            Photo Frame:
+            Real professional photograph — displayed with object-cover and face-centered.
           */}
-          <div className="relative w-full h-full rounded-xl sm:rounded-2xl overflow-hidden border border-[#D4AF37]/35 group-hover:border-[#D4AF37]/60 shadow-[0_8px_30px_rgba(0,0,0,0.85)] bg-[#0A0704] transition-colors duration-300">
+          <div className="relative w-full h-full rounded-xl sm:rounded-2xl overflow-hidden border border-[#D4AF37]/35 group-hover:border-[#D4AF37]/60 shadow-[0_8px_30px_rgba(0,0,0,0.85)] bg-[#111111] transition-colors duration-300">
             <Image
-              src="/images/portrait/hero-portrait.png"
-              alt="Portrait illustration of Parvez Ahmed against a warm sunset aesthetic"
+              src="/images/portrait/hero-portrait-new.jpg"
+              alt="Portrait of Parvez Ahmed — Geology and Mining undergraduate"
               fill
               priority={preload}
-              className="object-contain object-center"
+              className="object-cover object-top"
               sizes="(max-width: 640px) 300px, (max-width: 1024px) 380px, 440px"
             />
 

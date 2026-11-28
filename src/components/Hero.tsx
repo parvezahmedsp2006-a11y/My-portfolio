@@ -29,7 +29,7 @@ export function Hero({ initialSlideIndex }: HeroProps = {}) {
     <section
       id="hero"
       aria-label="Portfolio Introduction and Identity"
-      className="relative min-h-0 lg:min-h-screen bg-[#000000] text-[#F3F0E8] flex flex-col justify-center pt-16 sm:pt-20 lg:pt-28 pb-8 sm:pb-12 lg:pb-24 overflow-hidden"
+      className="relative min-h-0 lg:min-h-screen bg-[#000000] text-[#F3F0E8] flex flex-col justify-center pt-20 sm:pt-24 lg:pt-28 pb-8 sm:pb-12 lg:pb-24 overflow-hidden"
     >
       {/* 
         AUTHENTIC GEOLOGICAL VISUAL IDENTITY — FOUR-SCENE AUTOMATIC SLIDESHOW
@@ -146,7 +146,7 @@ export function Hero({ initialSlideIndex }: HeroProps = {}) {
                   aria-label="Download CV (CV coming soon)"
                 >
                   <FileDown className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#9C988F]" aria-hidden="true" />
-                  <span>Download CV (Coming Soon)</span>
+                  <span>Download CV <span className="hidden sm:inline">(Coming Soon)</span></span>
                 </button>
               )}
             </div>
