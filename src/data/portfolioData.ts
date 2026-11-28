@@ -75,6 +75,14 @@ export interface SkillCategory {
   items: SkillItem[];
 }
 
+export interface DocumentaryVideo {
+  id: string;
+  youtubeId: string;
+  title: string;
+  description: string;
+  tags?: string[];
+}
+
 export interface PortfolioData {
   personal: {
     name: string;
@@ -111,6 +119,7 @@ export interface PortfolioData {
     description: string;
     keyDeliverables: string[];
   }[];
+  documentaryVideos: DocumentaryVideo[];
 }
 
 export const PORTFOLIO_DATA: PortfolioData = {
@@ -579,6 +588,16 @@ export const PORTFOLIO_DATA: PortfolioData = {
         "Integrate geospatial data processing with modern, accessible web interfaces.",
         "Pursue advanced academic studies and collaborative geoscience initiatives.",
       ],
+    },
+  ],
+  documentaryVideos: [
+    {
+      id: "video-001",
+      youtubeId: "cykH_Rz42QI",
+      title: "আপনার পায়ের নিচের মাটি একসময় অ্যান্টার্কটিকার বরফে ঢাকা ছিল!",
+      description:
+        "শুনতে সায়েন্স ফিকশন মনে হলেও এটা সত্যি। বাংলাদেশের মাটির নিচে তুষারযুগের হিমবাহের ছাপ লুকিয়ে আছে। ভিডিওতে দেখুন: বড়পুকুরিয়ার কয়লা, গ্লসপটেরিস ফসিল ও টিলাইটের প্রমাণ।",
+      tags: ["Glacial Geology", "Gondwana", "Bangladesh", "Coal", "Fossil"],
     },
   ],
 };

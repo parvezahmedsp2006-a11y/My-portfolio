@@ -3,6 +3,7 @@ import { PORTFOLIO_DATA } from "@/data/portfolioData";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { LetterBounceHeading } from "@/components/ui/LetterBounceHeading";
+import { DocumentaryVideos } from "@/components/DocumentaryVideos";
 
 export function TechnicalProjects() {
   const projects = PORTFOLIO_DATA.technicalProjects;
@@ -41,6 +42,9 @@ export function TechnicalProjects() {
             </ScrollReveal>
           ))}
         </div>
+
+        {/* Documentary Videos */}
+        <DocumentaryVideos />
       </div>
     </section>
   );
