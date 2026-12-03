@@ -13,9 +13,9 @@ const CATEGORY_ICONS: Record<number, React.ComponentType<{ className?: string }>
 };
 
 const CATEGORY_FOOTERS: Record<number, string> = {
-  0: "Demonstrated in the architecture and codebase of GeoMine Resource Hub and personal projects.",
-  1: "Studied through academic lectures, laboratory practicals, and field sessions.",
-  2: "Practiced during ongoing development, testing, and technical documentation.",
+  0: "Applied in GeoMine Resource Hub and personal builds.",
+  1: "Covered via lectures, labs, and field sessions.",
+  2: "Practiced in active coding, testing, and docs.",
 };
 
 export function SkillsAndLearning() {
@@ -48,7 +48,7 @@ export function SkillsAndLearning() {
           <div className="w-14 h-0.5 bg-[#D4AF37] mt-4" aria-hidden="true" />
 
           <p className="mt-4 text-[15px] sm:text-base lg:text-[17px] font-sans text-[#D4CDBC] leading-[1.65] font-normal">
-            An honest overview of technologies I actively use in web development, concepts studied in my geology degree, and areas under current exploration.
+            Technologies I build with alongside core geological skills from my coursework.
           </p>
         </div>
 
@@ -60,19 +60,19 @@ export function SkillsAndLearning() {
             </span>
             <div className="inline-flex items-center gap-2 text-[#FAF8F5] font-medium">
               <span className="w-1.5 h-1.5 rotate-45 bg-[#D4AF37]" aria-hidden="true" />
-              <span>Currently Using (Active stack)</span>
+              <span>Currently Using</span>
             </div>
             <div className="inline-flex items-center gap-2 text-[#FAF8F5] font-medium">
               <span className="w-1.5 h-1.5 rotate-45 bg-[#E5C378]" aria-hidden="true" />
-              <span>Learning (Active study)</span>
+              <span>Learning</span>
             </div>
             <div className="inline-flex items-center gap-2 text-[#FAF8F5] font-medium">
               <span className="w-1.5 h-1.5 rotate-45 bg-white/60" aria-hidden="true" />
-              <span>Familiar With (Coursework &amp; theory)</span>
+              <span>Familiar With</span>
             </div>
             <div className="inline-flex items-center gap-2 text-[#D4CDBC]">
               <span className="w-1.5 h-1.5 rotate-45 border border-white/40 bg-transparent" aria-hidden="true" />
-              <span>Planning to Explore (Upcoming)</span>
+              <span>Upcoming</span>
             </div>
           </div>
         </ScrollReveal>

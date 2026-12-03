@@ -50,7 +50,7 @@ export function ResearchInterests() {
             />
             <div className="w-14 h-0.5 bg-[#D4AF37] mt-4" />
             <p className="mt-4 text-[15px] sm:text-base lg:text-[17px] font-sans text-[#D4CDBC] leading-[1.65] font-normal">
-              Key areas of inquiry explored through undergraduate studies in Geology &amp; Mining, focusing on groundwater systems, mineral resources, petroleum geology, and spatial earth observation.
+              Core geological topics in my studies—groundwater systems, minerals, energy basins, and spatial mapping.
             </p>
           </div>
 
@@ -204,12 +204,8 @@ export function ResearchInterests() {
                 Undergraduate Work In Progress
               </h4>
               <p className="text-xs sm:text-[13px] font-sans text-[#9C988F] max-w-lg mx-auto leading-relaxed">
-                Field reports, mineralogy lab investigations, seminar presentations, and GIS terrain models will be documented here as academic coursework progresses.
+                Field reports, mineralogy lab logs, and GIS maps will be published here as coursework progresses.
               </p>
-              {/* TODO: Add genuine field trip reports, mineralogy lab observations, seminar papers, and GIS maps */}
-              <span className="inline-block text-[10.5px] font-mono text-[#D4AF37]/80 bg-[#D4AF37]/10 px-2.5 py-0.5 rounded border border-[#D4AF37]/25 mt-1">
-                TODO: Awaiting verified undergraduate field report and laboratory submissions
-              </span>
             </div>
           )}
         </div>

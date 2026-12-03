@@ -112,7 +112,7 @@ export function BeyondTheHorizon() {
             </div>
 
             <p className="text-xs sm:text-[13.5px] font-sans text-[#A8A09A] leading-relaxed max-w-xl">
-              A personal record of places visited across Bangladesh from my home base in Narsingdi, documenting coastal landforms, regional terrain, and field memories.
+              Field and travel records across Bangladesh from Narsingdi, documenting landforms and regional terrain.
             </p>
           </div>
 

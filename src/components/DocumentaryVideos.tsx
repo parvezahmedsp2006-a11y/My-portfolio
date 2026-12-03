@@ -118,8 +118,7 @@ export function DocumentaryVideos() {
         </h2>
         <div className="w-10 h-0.5 bg-[#D4AF37] mt-3 mb-3" />
         <p className="text-[14px] sm:text-[15px] font-sans text-[#9C988F] leading-relaxed">
-          Short educational videos explaining geological concepts, Bangladesh&apos;s earth history,
-          and field observations — created to make earth science accessible to everyone.
+          Short documentary videos exploring geological concepts and Bangladesh&apos;s earth history.
         </p>
       </div>
 

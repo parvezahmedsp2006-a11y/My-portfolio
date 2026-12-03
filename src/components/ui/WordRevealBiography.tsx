@@ -47,16 +47,16 @@ export const BIOGRAPHY_PARAGRAPHS: ParagraphConfig[] = [
   {
     id: "bio-p1",
     fullText:
-      "I am an undergraduate student in Geology and Mining at the University of Rajshahi. I am drawn to understanding the Earth's physical processes, geological formations, and natural resources.",
+      "I am a 2nd-year Geology and Mining student at the University of Rajshahi, exploring Earth's processes, rock formations, and natural resources.",
     startDelayDesktop: 100,
     startDelayMobile: 80,
     segments: [
-      { text: "I am an undergraduate student in", highlight: false },
+      { text: "I am a 2nd-year", highlight: false },
       { text: "Geology and Mining", highlight: true },
-      { text: "at the", highlight: false },
-      { text: "University of Rajshahi", highlight: true, trailingPunctuation: "." },
+      { text: "student at the", highlight: false },
+      { text: "University of Rajshahi", highlight: true, trailingPunctuation: "," },
       {
-        text: "I am drawn to understanding the Earth's physical processes, geological formations, and natural resources.",
+        text: "exploring Earth's processes, rock formations, and natural resources.",
         highlight: false,
       },
     ],
@@ -64,16 +64,16 @@ export const BIOGRAPHY_PARAGRAPHS: ParagraphConfig[] = [
   {
     id: "bio-p2",
     fullText:
-      "Alongside earth science, I have developed a strong passion for web development. I enjoy building practical digital products, including the GeoMine Resource Hub, an educational platform I designed to organize departmental materials for students.",
-    startDelayDesktop: 650,
-    startDelayMobile: 440,
+      "Alongside my studies, I build practical software for students—most notably the GeoMine Resource Hub for organizing departmental study materials.",
+    startDelayDesktop: 550,
+    startDelayMobile: 380,
     segments: [
-      { text: "Alongside earth science, I have developed a strong passion for", highlight: false },
-      { text: "web development", highlight: true, trailingPunctuation: "." },
-      { text: "I enjoy building practical digital products, including the", highlight: false },
-      { text: "GeoMine Resource Hub", highlight: true, trailingPunctuation: "," },
+      { text: "Alongside my studies, I practice", highlight: false },
+      { text: "web development", highlight: true },
+      { text: "and build student tools like the", highlight: false },
+      { text: "GeoMine Resource Hub", highlight: true },
       {
-        text: "an educational platform I designed to organize departmental materials for students.",
+        text: "for organizing departmental materials.",
         highlight: false,
       },
     ],
@@ -81,21 +81,20 @@ export const BIOGRAPHY_PARAGRAPHS: ParagraphConfig[] = [
   {
     id: "bio-p3",
     fullText:
-      "Alongside my studies, I am continually exploring how modern web technologies and digital tools can support geological data analysis and educational applications.",
-    startDelayDesktop: 1150,
-    startDelayMobile: 780,
+      "My focus is connecting modern digital tools with geological data analysis and education.",
+    startDelayDesktop: 950,
+    startDelayMobile: 660,
     segments: [
       {
-        text: "Alongside my studies, I am continually exploring how",
+        text: "My focus is connecting",
         highlight: false,
       },
       { text: "digital tools", highlight: true },
-      { text: "and modern web technologies can support", highlight: false },
+      { text: "with", highlight: false },
       { text: "geological data analysis", highlight: true },
       {
-        text: "and educational applications.",
+        text: "and education.",
         highlight: false,
-        trailingPunctuation: ".",
       },
     ],
   },

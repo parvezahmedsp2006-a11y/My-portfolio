@@ -30,7 +30,7 @@ export function TechnicalProjects() {
           />
           <div className="w-14 h-0.5 bg-[#D4AF37] mt-4" />
           <p className="mt-4 text-[15px] sm:text-base lg:text-[17px] font-sans text-[#D4CDBC] leading-[1.65] font-normal">
-            Practical web applications built to address real academic challenges and strengthen my full-stack programming skills, using modern web technologies and structured data design.
+            Practical web applications built to solve real academic problems with modern full-stack tools.
           </p>
         </div>
 

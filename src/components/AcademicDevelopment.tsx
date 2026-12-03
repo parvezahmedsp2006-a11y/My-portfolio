@@ -7,9 +7,9 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { LetterBounceHeading } from "@/components/ui/LetterBounceHeading";
 
 const HORIZON_LABELS: Record<number, string> = {
-  0: "Current Focus · Undergraduate Studies & Web Foundations",
-  1: "Next Steps · Full-Stack Competencies & Practical Tools",
-  2: "Long-Term Vision · Digital Products & Web Business",
+  0: "Current Focus · 2nd Year & Web Stack",
+  1: "Next Steps · Full-Stack Products",
+  2: "Long-Term · Digital Geoscience",
 };
 
 export function AcademicDevelopment() {
@@ -42,7 +42,7 @@ export function AcademicDevelopment() {
           <div className="w-14 h-0.5 bg-[#D4AF37] mt-4" aria-hidden="true" />
 
           <p className="mt-4 text-[15px] sm:text-base lg:text-[17px] font-sans text-[#D4CDBC] leading-[1.65] font-normal">
-            A clear roadmap detailing what I am currently studying, what I am learning in web development, and my long-term goals for building practical digital products.
+            Near-term academic focus, full-stack milestones, and long-term digital geoscience goals.
           </p>
         </div>
 

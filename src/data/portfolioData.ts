@@ -125,11 +125,11 @@ export interface PortfolioData {
 export const PORTFOLIO_DATA: PortfolioData = {
   personal: {
     name: "Parvez Ahmed",
-    headline: "Undergraduate in Geology & Mining · Aspiring Full-Stack Developer",
+    headline: "2nd-Year Geology & Mining Student · Web Developer",
     subheadline:
-      "Undergraduate student in Geology & Mining with a keen interest in earth processes and modern web development. Building practical tools and working toward becoming a full-stack developer.",
+      "2nd-year Geology & Mining student building practical educational web tools.",
     academicIntro:
-      "Undergraduate student in Geology & Mining, interested in earth sciences and building educational web tools.",
+      "2nd-year Geology & Mining student at the University of Rajshahi, building practical educational web tools.",
     department: "Department of Geology and Mining",
     institution: "University of Rajshahi",
     program: "B.Sc. (Hons.) in Geology and Mining",
@@ -152,81 +152,80 @@ export const PORTFOLIO_DATA: PortfolioData = {
     portraitAlt:
       "Portrait illustration of Parvez Ahmed against a warm sunset aesthetic",
     bioOverview: [
-      "I am an undergraduate student in Geology and Mining at the University of Rajshahi. I am drawn to understanding the Earth's physical processes, geological formations, and natural resources.",
-      "Alongside earth science, I have developed a strong passion for web development. I enjoy building practical digital products, including the GeoMine Resource Hub, an educational platform I designed to organize departmental materials for students.",
-      "My academic focus is on earth sciences, and I am continually exploring how modern web technologies and digital tools can support geological data analysis and educational applications.",
+      "I am a 2nd-year Geology and Mining student at the University of Rajshahi, exploring Earth's physical processes, rock formations, and natural resources.",
+      "Alongside earth science, I build practical student web tools—most notably the GeoMine Resource Hub for organizing departmental study materials.",
+      "My focus is connecting geological study with modern web technologies to create clear, accessible educational applications.",
     ],
   },
 
   // Research Statement Block
-  // TODO: Refine this personal statement with your exact prospective research questions
   researchStatement:
-    "My academic inquiry focuses on the intersection of hydrogeology and spatial analysis, exploring how sediment layering governs regional aquifer dynamics and water sustainability in alluvial plains. I aim to apply computational tools and field-verified datasets to investigate groundwater recharge vulnerability and natural resource management.",
+    "Exploring how sediment layering shapes regional aquifers and groundwater sustainability, combining field observations with digital spatial tools.",
 
   // 4 Academic Interests grounded in undergraduate studies
   researchInterests: [
     {
       title: "Hydrogeology",
       shortDesc:
-        "Aquifer characteristics, groundwater flow, and regional water resource sustainability.",
+        "Aquifer behavior, groundwater recharge, and regional water sustainability.",
       extendedDesc:
-        "Studying aquifer dynamics, recharge mechanisms, and groundwater behavior in alluvial plains to understand water sustainability.",
+        "Studying aquifer dynamics and recharge mechanisms in alluvial plains.",
       focusTopics: [
-        "Sedimentary Aquifer Systems",
-        "Groundwater Recharge & Flow",
-        "Water Quality & Hydrogeochemistry",
-        "Alluvial Basin Water Balance",
+        "Sedimentary Aquifers",
+        "Groundwater Recharge",
+        "Hydrogeochemistry",
+        "Alluvial Water Balance",
       ],
       scientificInquiry:
-        "How do seasonal recharge variations and sediment layering influence groundwater availability and quality in alluvial basins?",
+        "How do recharge variations and sediment layering shape groundwater availability?",
       iconName: "Droplets",
     },
     {
       title: "Mineral Resources",
       shortDesc:
-        "Economic geology, mineral formation, and responsible resource extraction.",
+        "Economic deposits, ore formation, and responsible exploration.",
       extendedDesc:
-        "Examining the geological processes behind metallic and industrial mineral deposits, emphasizing sustainable exploration practices.",
+        "Examining geological processes behind metallic and industrial mineral deposits.",
       focusTopics: [
-        "Economic Mineralogy & Rock Types",
-        "Placer & Sedimentary Deposits",
-        "Mineral Identification & Ore Petrology",
-        "Responsible Mineral Exploration",
+        "Economic Mineralogy",
+        "Placer Deposits",
+        "Ore Petrology",
+        "Sustainable Exploration",
       ],
       scientificInquiry:
-        "What geological conditions and hydrodynamic processes lead to the concentration of valuable heavy minerals in river systems?",
+        "What hydrodynamic processes concentrate heavy minerals in river systems?",
       iconName: "Pickaxe",
     },
     {
       title: "Petroleum Geology",
       shortDesc:
-        "Sedimentary basin formation, reservoir rocks, and subsurface energy systems.",
+        "Sedimentary basins, reservoir porosity, and trapping systems.",
       extendedDesc:
-        "Exploring how sedimentary basins evolve over time, how source rocks mature, and what factors determine reservoir porosity and permeability.",
+        "Studying basin evolution, source rocks, and reservoir permeability.",
       focusTopics: [
-        "Sedimentary Basin Evolution",
-        "Reservoir Rocks & Porosity",
-        "Stratigraphic & Structural Trapping",
-        "Basic Well-Log Principles",
+        "Basin Evolution",
+        "Reservoir Porosity",
+        "Stratigraphic Traps",
+        "Well-Log Basics",
       ],
       scientificInquiry:
-        "How do sediment compaction and mineral cementation influence fluid storage and movement in sandstone reservoirs?",
+        "How do compaction and cementation affect fluid flow in sandstone reservoirs?",
       iconName: "Flame",
     },
     {
       title: "GIS & Remote Sensing",
       shortDesc:
-        "Satellite imagery, digital elevation models, and spatial geological mapping.",
+        "Satellite imagery, elevation models, and spatial geological mapping.",
       extendedDesc:
-        "Learning to use satellite imagery and digital elevation data to analyze surface landforms, structural lineaments, and geological features.",
+        "Using satellite imagery and DEM data to map landforms and structures.",
       focusTopics: [
-        "Satellite Image Interpretation",
-        "Digital Elevation Model (DEM) Analysis",
-        "Geological Surface Mapping",
-        "Spatial Data for Water & Land",
+        "Satellite Imagery",
+        "DEM Terrain Analysis",
+        "Surface Mapping",
+        "Spatial Hydrology",
       ],
       scientificInquiry:
-        "How effectively can digital elevation models and satellite data assist in mapping geological structures across flat plains?",
+        "How effectively can DEM and satellite data map structures across flat plains?",
       iconName: "Compass",
     },
   ],
@@ -285,105 +284,103 @@ export const PORTFOLIO_DATA: PortfolioData = {
       id: "geomine",
       title: "GeoMine Resource Hub",
       category: "Full-Stack Web Application · Educational Platform",
-      subtitle: "Academic Resource Platform for Departmental Students",
+      subtitle: "Departmental Study Portal for Geology Students",
       description:
-        "An educational platform built for departmental students to organize and access coursework materials, lecture slides, and curriculum syllabi in one structured portal.",
+        "Centralized portal helping departmental students browse lecture slides, coursework notes, and syllabi by semester.",
       role: "Creator & Developer",
       timeline: "Educational Platform",
       problemStatement:
-        "Course study materials, past exam questions, and lecture slides were often scattered across informal chat groups and unorganized personal drives. GeoMine Resource Hub centralizes these resources into a structured, searchable catalog aligned with the curriculum syllabus.",
+        "Replaces scattered chat-group files with a structured, syllabus-aligned digital catalog.",
       verifiedContributions: [
         {
-          title: "Full-Stack Application Architecture",
+          title: "Full-Stack Architecture",
           description:
-            "Built using Next.js 16 App Router, React 19, TypeScript, and Prisma ORM for a type-safe and modular web application.",
+            "Built with Next.js 16 App Router, React 19, TypeScript, and Prisma ORM.",
         },
         {
-          title: "Curriculum Navigation Hierarchy",
+          title: "8-Semester Navigation",
           description:
-            "Structured an 8-semester course navigation (Year → Semester → Course → Resources) mirroring the official B.Sc. (Hons.) curriculum.",
-        },
-        {
-          title: "In-Browser PDF Document Viewing",
-          description:
-            "Integrated document previewing with zoom, page navigation, fit-to-width, and direct download capabilities.",
-        },
-        {
-          title: "Role-Based Upload Pipeline",
-          description:
-            "Implemented an upload workflow allowing student Course Representatives to submit materials for administrative review.",
-        },
-        {
-          title: "Automated Testing Suite",
-          description:
-            "Wrote 20 Vitest test suites (153 tests) verifying database schemas, role authorization, and API route security.",
-        },
-      ],
-      myContribution: [
-        "Built the full-stack web application using Next.js 16 App Router and TypeScript.",
-        "Created normalized Prisma schemas supporting SQLite in local development and PostgreSQL for production.",
-        "Designed the 8-semester curriculum navigation matching the B.Sc. (Hons.) syllabus.",
-        "Integrated an in-browser PDF viewer with preview, zoom, page controls, and download options.",
-        "Implemented Course Representative upload workflows with administrative controls.",
-        "Wrote 20 Vitest test suites (153 passing tests) covering data models, permissions, and API endpoints.",
-      ],
-      technologies: [
-        {
-          category: "Frontend & UI",
-          stack: ["Next.js 16 (App Router)", "React 19", "Tailwind CSS v4", "Lucide React"],
-        },
-        {
-          category: "Backend & Data",
-          stack: ["TypeScript", "Prisma ORM", "SQLite (Local)", "PostgreSQL (Production)"],
-        },
-        {
-          category: "Security & Testing",
-          stack: ["JWT Authentication", "Bcrypt.js", "Vitest (153 Tests)"],
-        },
-      ],
-      status: "MVP completed, deployment planned",
-      statusNote:
-        "Developed and verified in local development with 20 Vitest test suites (153 tests). Complete source code is maintained on GitHub; live server deployment is planned.",
-      testSuiteEvidence: "20 passing test suites (153 unit and integration tests) verifying database models, authentication, and API endpoints",
-      githubUrl: "https://github.com/parvezahmedsp2006-a11y/geo-mine-resource-hub",
-      demoUrl: process.env.NEXT_PUBLIC_GEOMINE_DEMO_URL || undefined,
-      keyFeatures: [
-        {
-          title: "8-Semester Curriculum Hierarchy",
-          description:
-            "Organized by academic year, semester, and course codes matching the official B.Sc. (Hons.) curriculum.",
+            "Structured Year → Semester → Course hierarchy matching the B.Sc. (Hons.) syllabus.",
         },
         {
           title: "In-Browser PDF Viewer",
           description:
-            "Direct document preview with zoom, fit-to-width, pagination, and downloading options.",
+            "Instant document preview with zoom, page controls, and direct download.",
         },
         {
-          title: "Course Representative Upload Workflow",
+          title: "Role-Based Upload Pipeline",
           description:
-            "Allows student representatives to submit slides and lecture notes with administrative review.",
+            "Course Representatives submit materials for admin review and publishing.",
         },
         {
-          title: "Structured Resource Search",
+          title: "Automated Testing Suite",
           description:
-            "Filter materials by course code, material type (Notes, Questions, Lab Guides), and file format.",
+            "20 Vitest suites (153 tests) covering schemas, auth, and API routes.",
+        },
+      ],
+      myContribution: [
+        "Built the full-stack Next.js 16 + TypeScript application.",
+        "Modeled Prisma schemas for SQLite (local) and PostgreSQL (production).",
+        "Designed the 8-semester curriculum catalog and in-browser PDF viewer.",
+        "Implemented Course Rep upload workflows and 153 Vitest tests.",
+      ],
+      technologies: [
+        {
+          category: "Frontend & UI",
+          stack: ["Next.js 16", "React 19", "Tailwind CSS v4", "Lucide React"],
+        },
+        {
+          category: "Backend & Data",
+          stack: ["TypeScript", "Prisma ORM", "SQLite", "PostgreSQL"],
+        },
+        {
+          category: "Security & Testing",
+          stack: ["JWT Auth", "Bcrypt.js", "Vitest (153 Tests)"],
+        },
+      ],
+      status: "Completed MVP",
+      statusNote:
+        "Verified locally with 153 Vitest tests; full source maintained on GitHub.",
+      testSuiteEvidence: "Unit & integration tests covering schemas, auth, and API security",
+      githubUrl: "https://github.com/parvezahmedsp2006-a11y/geo-mine-resource-hub",
+      demoUrl: process.env.NEXT_PUBLIC_GEOMINE_DEMO_URL || undefined,
+      keyFeatures: [
+        {
+          title: "8-Semester Hierarchy",
+          description:
+            "Organized by year, semester, and official course codes.",
+        },
+        {
+          title: "In-Browser PDF Viewer",
+          description:
+            "Preview documents with zoom, pagination, and download controls.",
+        },
+        {
+          title: "Course Rep Uploads",
+          description:
+            "Moderated submission flow for slides and lecture notes.",
+        },
+        {
+          title: "Structured Search",
+          description:
+            "Filter by course code, resource type, and format.",
         },
       ],
       technicalDecisions: [
         {
           title: "Dual Database Strategy",
           detail:
-            "Configured Prisma schemas for fast local development with SQLite and reproducible PostgreSQL migrations for production.",
+            "SQLite for fast local development with reproducible PostgreSQL production schemas.",
         },
         {
           title: "Role-Scoped Access Control",
           detail:
-            "Enforced server-side checks so student representatives can only upload to their assigned semesters, preventing unauthorized edits.",
+            "Server-side checks restrict Course Rep uploads to assigned semesters.",
         },
         {
-          title: "Accessible and Clean Interface",
+          title: "Clean Editorial UI",
           detail:
-            "Designed a clean, readable user interface with strong contrast, clear typography, and keyboard navigation.",
+            "High-contrast layout with clear typography and keyboard accessibility.",
         },
       ],
     },
@@ -399,36 +396,30 @@ export const PORTFOLIO_DATA: PortfolioData = {
       academicYear: "1st Year Undergraduate",
       status: "Completed Coursework",
       description:
-        "Built core foundational knowledge of physical geological processes, landform development, and mineral crystal structures.",
+        "Core physical earth processes, surface landforms, and mineral crystallography.",
       topics: [
         "Physical & General Geology",
         "Mineralogy & Crystallography",
         "Geomorphology & Surface Dynamics",
-        "Optical Mineralogy & Petrology Labs",
+        "Optical Mineralogy Labs",
       ],
-      // Optional fields: hidden if empty
-      // TODO: Add notable course projects if applicable
       notableProjects: [],
-      // TODO: Add field trips if applicable
       fieldTrips: [],
-      // TODO: Add academic awards or scholarships if applicable
       awards: [],
-      // TODO: Add CGPA or examination results when available
       cgpaOrResult: undefined,
     },
     {
       category: "Core Geological Disciplines",
       academicYear: "2nd Year Undergraduate",
-      status: "Completed Coursework",
+      status: "Current / Upcoming Coursework",
       description:
-        "Deepened understanding of rock formations, deformation tectonics, sedimentary layering, and fossil records.",
+        "Rock formations, structural deformation, stratigraphy, and fossil records.",
       topics: [
         "Sedimentary & Metamorphic Petrology",
         "Structural Geology & Tectonics",
         "Stratigraphy & Historical Geology",
         "Invertebrate Paleontology",
       ],
-      // Optional fields: hidden if empty
       notableProjects: [],
       fieldTrips: [],
       awards: [],
@@ -439,14 +430,13 @@ export const PORTFOLIO_DATA: PortfolioData = {
       academicYear: "3rd & 4th Year Undergraduate",
       status: "Current / Upcoming Coursework",
       description:
-        "Applying geological principles to groundwater systems, energy resources, spatial mapping, and mining operations.",
+        "Groundwater systems, mineral economics, energy basins, and GIS mapping.",
       topics: [
-        "Hydrogeology & Groundwater Resources",
-        "Mining Geology & Mineral Economics",
-        "Petroleum Geology & Basin Evaluation",
+        "Hydrogeology & Water Resources",
+        "Mining Geology & Economics",
+        "Petroleum & Basin Evaluation",
         "Geophysics & Remote Sensing / GIS",
       ],
-      // Optional fields: hidden if empty
       notableProjects: [],
       fieldTrips: [],
       awards: [],
@@ -456,97 +446,97 @@ export const PORTFOLIO_DATA: PortfolioData = {
 
   skills: [
     {
-      category: "Web Development & Programming",
+      category: "Web Development",
       items: [
         {
           name: "Next.js 16 & React 19",
           level: "Currently Using",
-          note: "Building full-stack projects using the App Router, server components, and responsive layouts.",
+          note: "Full-stack apps with App Router and server components.",
         },
         {
           name: "TypeScript & JavaScript",
           level: "Currently Using",
-          note: "Writing type-safe code, explicit interfaces, and asynchronous functions.",
+          note: "Type-safe interfaces, APIs, and async workflows.",
         },
         {
           name: "Tailwind CSS",
           level: "Currently Using",
-          note: "Creating responsive, accessible, and clean user interfaces with modern styling.",
+          note: "Responsive, accessible UI systems.",
         },
         {
-          name: "Prisma ORM & SQL Databases",
+          name: "Prisma ORM & SQL",
           level: "Currently Using",
-          note: "Defining database schemas, handling relationships, and running migrations with SQLite and PostgreSQL.",
+          note: "Relational schemas and migrations (SQLite & PostgreSQL).",
         },
         {
           name: "Git & GitHub",
           level: "Currently Using",
-          note: "Managing version control, branches, atomic commits, and maintaining open-source code.",
+          note: "Version control, clean commits, and open-source repos.",
         },
         {
           name: "Python",
           level: "Learning",
-          note: "Studying Python scripting and scientific data manipulation (NumPy, Pandas) for geological and hydrological data analysis.",
+          note: "Scientific data analysis (NumPy, Pandas) for geoscience.",
         },
       ],
     },
     {
-      category: "Geological Knowledge & Fieldwork",
+      category: "Geology & Fieldwork",
       items: [
         {
           name: "Physical Geology & Geomorphology",
           level: "Familiar With",
-          note: "Understanding earth surface dynamics, weathering processes, and landscape evolution.",
+          note: "Surface processes, weathering, and landform evolution.",
         },
         {
           name: "Mineralogy & Optical Petrology",
           level: "Familiar With",
-          note: "Identifying hand-specimen minerals and examining rock thin-sections under petrographic microscopes.",
+          note: "Hand-specimen identification and thin-section microscopy.",
         },
         {
           name: "Structural Geology & Stratigraphy",
           level: "Familiar With",
-          note: "Studying rock deformation, faults, folds, and sedimentary layer sequences.",
+          note: "Folds, faults, deformation, and sedimentary sequences.",
         },
         {
           name: "Hydrogeology & Water Resources",
           level: "Learning",
-          note: "Studying aquifer properties, groundwater flow mechanisms, and water resource management.",
+          note: "Aquifer dynamics, groundwater flow, and sustainability.",
         },
         {
-          name: "Geological Field Measurement",
+          name: "Field Measurement",
           level: "Familiar With",
-          note: "Practicing compass use, strike and dip measurements, and outcrop observations in field excursions.",
+          note: "Compass navigation, strike/dip, and outcrop logging.",
         },
         {
           name: "GIS & Remote Sensing",
           level: "Learning",
-          note: "Learning digital elevation models (DEM) and spatial mapping tools for geological observation.",
+          note: "DEM terrain modeling and spatial geological mapping.",
         },
       ],
     },
     {
-      category: "Tools & Working Practices",
+      category: "Tools & Practices",
       items: [
         {
-          name: "VS Code & Development Tools",
+          name: "VS Code & Dev Tooling",
           level: "Currently Using",
-          note: "Primary working environment for TypeScript, React, and Next.js development.",
+          note: "Primary editor for TypeScript and Next.js builds.",
         },
         {
           name: "Automated Testing (Vitest)",
           level: "Currently Using",
-          note: "Writing unit and integration test suites to verify database queries and API endpoints.",
+          note: "Unit and integration suites for APIs and schemas.",
         },
         {
           name: "Technical Documentation",
           level: "Currently Using",
-          note: "Documenting application architecture, setup guides, and repository READMEs clearly.",
+          note: "Architecture notes, READMEs, and setup guides.",
         },
         {
-          name: "Curriculum Organization",
+          name: "Curriculum Structuring",
           level: "Currently Using",
-          note: "Structuring complex academic course materials logically, demonstrated in the GeoMine Resource Hub.",
+          note: "Organizing academic resources in GeoMine Hub.",
         },
       ],
     },
@@ -555,38 +545,38 @@ export const PORTFOLIO_DATA: PortfolioData = {
   futureGoals: [
     {
       timeframe: "Near-Term",
-      stage: "Undergraduate Studies & Web Foundations",
-      title: "Completing Undergraduate Studies & Strengthening Web Foundations",
+      stage: "2nd-Year Studies & Web Foundations",
+      title: "Undergraduate Studies & Core Web Stack",
       description:
-        "Focusing on completing undergraduate coursework while consistently building hands-on web projects using Next.js, React, and TypeScript.",
+        "Completing B.Sc. coursework while building practical Next.js and TypeScript projects.",
       keyDeliverables: [
-        "Complete advanced coursework in hydrogeology, structural geology, and mineral resources.",
-        "Maintain and refine the GeoMine Resource Hub repository with clean documentation and tests.",
-        "Deepen practical understanding of backend development, API design, and database workflows.",
+        "Complete core coursework in structural geology, hydrogeology, and mineralogy.",
+        "Expand GeoMine Resource Hub with tested features and documentation.",
+        "Strengthen backend API design and database architecture skills.",
       ],
     },
     {
       timeframe: "Medium-Term",
-      stage: "Full-Stack Development & Practical Tools",
-      title: "Full-Stack Competencies & Practical Digital Products",
+      stage: "Full-Stack Engineering",
+      title: "Production Full-Stack Products",
       description:
-        "Advancing toward becoming a full-stack developer by building practical digital products, mastering backend architecture, and understanding production deployments.",
+        "Shipping reliable web apps with solid authentication, deployments, and performance.",
       keyDeliverables: [
-        "Master advanced full-stack concepts, including serverless architecture, authentication, and caching.",
-        "Build and deploy practical web applications that solve specific problems for students and everyday users.",
-        "Gain experience with cloud hosting platforms and automated continuous integration workflows.",
+        "Master serverless APIs, auth flows, and caching patterns.",
+        "Deploy practical tools solving everyday problems for students.",
+        "Adopt CI workflows and cloud production monitoring.",
       ],
     },
     {
       timeframe: "Long-Term",
-      stage: "Earth Science & Digital Scientific Tools",
-      title: "Scientific Software & Digital Earth Science Tools",
+      stage: "Geoscience & Software",
+      title: "Digital Earth Science Tools",
       description:
-        "Applying combined problem-solving skills to develop robust scientific software, educational platforms, and digital tools that support geological research and community education.",
+        "Combining geological training and software skills to build open geoscience tools.",
       keyDeliverables: [
-        "Develop open-source digital tools that facilitate geological study and academic resource sharing.",
-        "Integrate geospatial data processing with modern, accessible web interfaces.",
-        "Pursue advanced academic studies and collaborative geoscience initiatives.",
+        "Create open-source resources for earth science education.",
+        "Integrate geospatial datasets with clean web interfaces.",
+        "Pursue graduate research and interdisciplinary collaborations.",
       ],
     },
   ],

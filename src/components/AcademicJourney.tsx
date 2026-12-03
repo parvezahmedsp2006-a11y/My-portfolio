@@ -36,7 +36,7 @@ export function AcademicJourney() {
           <div className="w-14 h-0.5 bg-[#D4AF37] mt-4" aria-hidden="true" />
 
           <p className="mt-4 text-[15px] sm:text-base lg:text-[17px] font-sans text-[#D4CDBC] leading-[1.65] font-normal">
-            Four-year undergraduate degree curriculum, outlining foundational coursework, laboratory training, and ongoing academic subjects.
+            Four-year B.Sc. (Hons.) curriculum covering foundational earth sciences, lab practicals, and applied geology.
           </p>
         </div>
 
@@ -47,7 +47,7 @@ export function AcademicJourney() {
               <div className="space-y-2.5">
                 <div className="inline-flex items-center gap-2 text-xs font-mono text-[#D4AF37] uppercase tracking-wider font-medium">
                   <Landmark className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" aria-hidden="true" />
-                  <span>Undergraduate Degree Foundation</span>
+                  <span>Degree Foundation</span>
                 </div>
                 <LetterBounceHeading
                   as="h3"
@@ -56,7 +56,7 @@ export function AcademicJourney() {
                   staggerMs={38}
                 />
                 <p className="text-[14px] sm:text-[15px] font-sans text-[#D4CDBC] font-normal max-w-2xl leading-[1.6]">
-                  Undergraduate curriculum integrating geological field observation, laboratory mineralogy, and physical earth processes.
+                  Combining geological fieldwork, laboratory petrology, and physical earth studies.
                 </p>
               </div>
 
@@ -67,7 +67,7 @@ export function AcademicJourney() {
                 </div>
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-[#D4AF37]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] animate-pulse" aria-hidden="true" />
-                  <span className="font-semibold">Undergraduate Student</span>
+                  <span className="font-semibold">2nd-Year Student</span>
                 </div>
               </div>
             </div>
@@ -232,11 +232,11 @@ export function AcademicJourney() {
                         <div className="mt-4 pt-3 border-t border-white/[0.06] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-sans text-[#9C988F]">
                           <span>
                             {isCompleted
-                              ? "Completed and assessed via laboratory & theory examinations."
-                              : "Core curriculum currently undertaken in active semester coursework."}
+                              ? "Lab & theory assessed."
+                              : "Active semester coursework."}
                           </span>
                           <span className="font-mono text-xs text-[#7E7A72] shrink-0 font-medium">
-                            Undergraduate Program
+                            B.Sc. (Hons.)
                           </span>
                         </div>
                       </div>

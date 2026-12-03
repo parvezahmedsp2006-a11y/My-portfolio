@@ -65,7 +65,7 @@ export function ContactAndFooter() {
           <div className="w-14 h-0.5 bg-[#D4AF37] mt-4" aria-hidden="true" />
 
           <p className="mt-4 text-[15px] sm:text-base lg:text-[17px] font-sans text-[#D4CDBC] leading-[1.65] font-normal">
-            I am always open to conversations about web development, academic studies in geology, practical digital tools, or collaborative opportunities.
+            Open to conversations on web development, geology studies, or project collaborations.
           </p>
         </div>
 
@@ -118,7 +118,7 @@ export function ContactAndFooter() {
                       {personal.email}
                     </p>
                     <p className="text-xs sm:text-[13px] font-sans text-[#D4CDBC] font-normal leading-relaxed pt-1">
-                      Direct channel for inquiries about web development, academic studies, or project collaborations.
+                      Direct channel for inquiries and collaborations.
                     </p>
                   </div>
 
@@ -167,7 +167,7 @@ export function ContactAndFooter() {
                       {personal.githubUsername}
                     </span>
                     <p className="text-xs sm:text-[13px] font-sans text-[#D4CDBC] font-normal leading-relaxed pt-1">
-                      Public repositories, test suites, and source code for GeoMine Resource Hub and personal projects.
+                      Source code and tests for GeoMine Resource Hub and projects.
                     </p>
                   </div>
 
@@ -198,7 +198,7 @@ export function ContactAndFooter() {
                       Academic &amp; Research CV
                     </span>
                     <p className="text-xs sm:text-[13px] font-sans text-[#D4CDBC] font-normal leading-relaxed pt-1">
-                      Comprehensive record of undergraduate coursework, laboratory training, field studies, and technical development.
+                      Record of coursework, lab training, field studies, and projects.
                     </p>
                   </div>
 
@@ -242,7 +242,7 @@ export function ContactAndFooter() {
                       LinkedIn {personal.orcidUrl ? "· ORCID" : ""} {personal.researchGateUrl ? "· ResearchGate" : ""}
                     </span>
                     <p className="text-xs sm:text-[13px] font-sans text-[#D4CDBC] font-normal leading-relaxed pt-1">
-                      Professional profile for academic inquiry, scientific discussions, and network connections.
+                      Academic network and professional updates.
                     </p>
                   </div>
 
