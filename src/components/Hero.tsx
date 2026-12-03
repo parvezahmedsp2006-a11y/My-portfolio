@@ -6,6 +6,7 @@ import { PORTFOLIO_DATA } from "@/data/portfolioData";
 import { LetterBounceHeading } from "@/components/ui/LetterBounceHeading";
 import { Hero3DPortrait } from "@/components/ui/Hero3DPortrait";
 import { GeologicalHeroBackground } from "@/components/ui/GeologicalHeroBackground";
+import { MobileHeroSheet } from "@/components/ui/MobileHeroSheet";
 
 interface HeroProps {
   initialSlideIndex?: number;
@@ -29,21 +30,26 @@ export function Hero({ initialSlideIndex }: HeroProps = {}) {
     <section
       id="hero"
       aria-label="Portfolio Introduction and Identity"
-      className="relative min-h-0 lg:min-h-screen bg-[#000000] text-[#F3F0E8] flex flex-col justify-center pt-20 sm:pt-24 lg:pt-28 pb-8 sm:pb-12 lg:pb-24 overflow-hidden"
+      className="relative bg-[#000000] text-[#F3F0E8] overflow-hidden"
     >
-      {/* 
-        AUTHENTIC GEOLOGICAL VISUAL IDENTITY — FOUR-SCENE AUTOMATIC SLIDESHOW
-        1. Topographic Contours (Detailed elevation contour patterns)
-        2. Mountain Landscape (Dark geological mountain silhouettes with gold lighting)
-        3. Geological Strata (Layered sedimentary formations & chevron bedding)
-        4. Mineral Texture (Metamorphic rock face with golden quartz veins)
-        Enhanced with permanent vector elevation contours, layered mountain silhouettes, and strata.
-        Transitions smoothly every 6 seconds with a 1.4s crossfade.
-      */}
-      <GeologicalHeroBackground initialSceneIndex={initialSlideIndex} />
+      {/* Mobile / Tablet Editorial Portrait + Overlapping Bio Sheet */}
+      <MobileHeroSheet />
 
-      {/* Main Two-Column Balanced Hero Composition (Design 3: Minimal Cinematic Split) */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 w-full relative z-10">
+      {/* Desktop Hero Composition (Design 3: Minimal Cinematic Split) */}
+      <div className="hidden lg:flex lg:min-h-screen lg:flex-col lg:justify-center lg:pt-28 lg:pb-24 relative">
+        {/* 
+          AUTHENTIC GEOLOGICAL VISUAL IDENTITY — FOUR-SCENE AUTOMATIC SLIDESHOW
+          1. Topographic Contours (Detailed elevation contour patterns)
+          2. Mountain Landscape (Dark geological mountain silhouettes with gold lighting)
+          3. Geological Strata (Layered sedimentary formations & chevron bedding)
+          4. Mineral Texture (Metamorphic rock face with golden quartz veins)
+          Enhanced with permanent vector elevation contours, layered mountain silhouettes, and strata.
+          Transitions smoothly every 6 seconds with a 1.4s crossfade.
+        */}
+        <GeologicalHeroBackground initialSceneIndex={initialSlideIndex} />
+
+        {/* Main Two-Column Balanced Hero Composition (Design 3: Minimal Cinematic Split) */}
+        <div className="max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 w-full relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-12 xl:gap-16 items-center">
           {/* 
             LEFT COLUMN — PORTRAIT (Design 3: Minimal Cinematic Split)
@@ -152,6 +158,7 @@ export function Hero({ initialSlideIndex }: HeroProps = {}) {
             </div>
           </div>
         </div>
+      </div>
       </div>
     </section>
   );
