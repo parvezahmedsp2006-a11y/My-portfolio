@@ -147,14 +147,18 @@ export function Navbar() {
           className={`transition-all duration-300 ${
             scrolled
               ? "bg-[#000000]/95 backdrop-blur-md border-b border-white/[0.08] shadow-[0_4px_24px_rgba(0,0,0,0.8)]"
-              : "bg-[#000000]/70 backdrop-blur-sm border-b border-white/[0.04]"
+              : "bg-transparent md:bg-[#000000]/70 md:backdrop-blur-sm border-b border-transparent md:border-white/[0.04]"
           }`}
         >
-          <div className="max-w-6xl mx-auto px-6 lg:px-12 h-16 sm:h-18 flex items-center justify-between">
-            {/* Brand Wordmark (Newsreader Editorial Serif) */}
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 h-14 sm:h-16 md:h-18 flex items-center justify-between">
+            {/* Brand Wordmark (Hidden on mobile at top so it doesn't duplicate the Hero display name) */}
             <Link
               href="#"
-              className="font-serif text-xl sm:text-2xl tracking-tight text-[#FAF8F5] hover:text-[#D4AF37] transition-colors leading-none select-none font-medium"
+              className={`font-serif text-xl sm:text-2xl tracking-tight text-[#FAF8F5] hover:text-[#D4AF37] transition-all duration-200 leading-none select-none font-medium ${
+                scrolled
+                  ? "opacity-100 translate-y-0"
+                  : "opacity-0 -translate-y-1 pointer-events-none md:opacity-100 md:translate-y-0 md:pointer-events-auto"
+              }`}
               aria-label="Parvez Ahmed Homepage"
             >
               Parvez Ahmed
@@ -210,12 +214,16 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-2 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-sm text-[#D4AF37] hover:text-[#FFF4D0] focus-visible:outline-2 focus-visible:outline-[#D4AF37] transition-colors"
+                className={`p-2 min-h-[40px] min-w-[40px] flex items-center justify-center rounded-full text-[#D4AF37] hover:text-[#FFF4D0] focus-visible:outline-2 focus-visible:outline-[#D4AF37] transition-all ${
+                  scrolled
+                    ? "bg-transparent"
+                    : "bg-black/45 backdrop-blur-md border border-white/15"
+                }`}
                 aria-expanded={mobileMenuOpen}
                 aria-controls="mobile-menu"
                 aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
               >
-                {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
+                {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
               </button>
             </div>
           </div>
@@ -231,7 +239,9 @@ export function Navbar() {
           aria-valuenow={0}
           aria-valuemin={0}
           aria-valuemax={100}
-          className="fixed inset-x-0 top-16 sm:top-18 pointer-events-none h-[2px] sm:h-[2.5px] bg-[#1c1812] overflow-hidden"
+          className={`fixed inset-x-0 top-14 sm:top-16 md:top-18 pointer-events-none h-[2px] sm:h-[2.5px] bg-[#1c1812] overflow-hidden transition-opacity duration-200 ${
+            scrolled ? "opacity-100" : "opacity-0 md:opacity-100"
+          }`}
         >
           <div
             ref={progressBarRef}
@@ -245,12 +255,12 @@ export function Navbar() {
       {/* Mobile Dropdown Drawer */}
       <div
         id="mobile-menu"
-        className={`fixed inset-x-0 top-16 sm:top-18 z-40 md:hidden overflow-hidden transition-all duration-300 ease-out bg-[#000000]/98 border-b border-white/[0.08] backdrop-blur-xl ${
-          mobileMenuOpen ? "max-h-[460px] opacity-100 py-6 px-6 visible" : "max-h-0 opacity-0 p-0 invisible pointer-events-none"
+        className={`fixed inset-x-0 top-14 sm:top-16 z-40 md:hidden overflow-hidden transition-all duration-300 ease-out bg-[#000000]/98 border-b border-white/[0.08] backdrop-blur-xl ${
+          mobileMenuOpen ? "max-h-[420px] opacity-100 py-5 px-6 visible" : "max-h-0 opacity-0 p-0 invisible pointer-events-none"
         }`}
         aria-hidden={!mobileMenuOpen}
       >
-        <div className="space-y-3 max-w-sm mx-auto text-left">
+        <div className="space-y-2.5 max-w-sm mx-auto text-left">
           {NAV_LINKS.map((link) => {
             const isActive = (link.id === "hero" && activeSection === "hero") || activeSection === link.id;
             return (
@@ -266,30 +276,6 @@ export function Navbar() {
               </a>
             );
           })}
-
-          {/* Mobile Social Links */}
-          <div className="pt-3 mt-2 border-t border-white/10 flex items-center gap-4">
-            <a
-              href={PORTFOLIO_DATA.personal.linkedinUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-xs text-[#D4CDBC] hover:text-[#D4AF37] transition-colors py-1.5"
-              aria-label="Visit my LinkedIn profile (opens in new tab)"
-            >
-              <LinkedinIcon className="w-4 h-4" />
-              <span>LinkedIn</span>
-            </a>
-            <a
-              href={PORTFOLIO_DATA.personal.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-xs text-[#D4CDBC] hover:text-[#D4AF37] transition-colors py-1.5"
-              aria-label="Visit my GitHub profile (opens in new tab)"
-            >
-              <GithubIcon className="w-4 h-4" />
-              <span>GitHub</span>
-            </a>
-          </div>
         </div>
       </div>
     </>

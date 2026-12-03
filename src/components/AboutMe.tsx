@@ -85,7 +85,7 @@ export function AboutMe() {
 
           <LetterBounceHeading
             id="about-heading"
-            text="About Parvez Ahmed"
+            text="About Me"
             className="font-serif text-3xl sm:text-4xl lg:text-[48px] text-[#FAF8F5] font-medium sm:font-semibold tracking-tight leading-[1.15]"
             staggerMs={42}
           />

@@ -100,55 +100,6 @@ export function ContactAndFooter() {
                 <p className="pt-2 text-xs sm:text-[13px] font-sans text-[#9C988F] leading-relaxed font-normal">
                   Always open to conversations about web development, technology, and practical digital projects.
                 </p>
-
-                {/* Quick Social & Academic Connect Bar */}
-                <div className="pt-4 border-t border-white/[0.06] flex items-center justify-between">
-                  <span className="text-[11px] font-mono uppercase tracking-wider text-[#9C988F]">
-                    Profiles
-                  </span>
-                  <div className="flex items-center gap-2">
-                    <a
-                      href={personal.linkedinUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-2 min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded border border-white/10 bg-white/[0.02] text-[#D4CDBC] hover:text-[#D4AF37] hover:border-[#D4AF37]/50 transition-colors focus-visible:outline-2 focus-visible:outline-[#D4AF37]"
-                      aria-label="Visit my LinkedIn profile (opens in new tab)"
-                    >
-                      <LinkedinIcon className="w-3.5 h-3.5" />
-                    </a>
-                    {personal.orcidUrl && (
-                      <a
-                        href={personal.orcidUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-2 min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded border border-white/10 bg-white/[0.02] text-[#D4CDBC] hover:text-[#D4AF37] hover:border-[#D4AF37]/50 transition-colors focus-visible:outline-2 focus-visible:outline-[#D4AF37]"
-                        aria-label="Visit my ORCID record (opens in new tab)"
-                      >
-                        <OrcidIcon className="w-3.5 h-3.5" />
-                      </a>
-                    )}
-                    {personal.researchGateUrl && (
-                      <a
-                        href={personal.researchGateUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-2 min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded border border-white/10 bg-white/[0.02] text-[#D4CDBC] hover:text-[#D4AF37] hover:border-[#D4AF37]/50 transition-colors focus-visible:outline-2 focus-visible:outline-[#D4AF37]"
-                        aria-label="Visit my ResearchGate profile (opens in new tab)"
-                      >
-                        <ResearchGateIcon className="w-3.5 h-3.5" />
-                      </a>
-                    )}
-                    <a
-                      href={personal.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-2 min-w-[36px] min-h-[36px] inline-flex items-center justify-center rounded border border-white/10 bg-white/[0.02] text-[#D4CDBC] hover:text-[#D4AF37] hover:border-[#D4AF37]/50 transition-colors focus-visible:outline-2 focus-visible:outline-[#D4AF37]"
-                      aria-label="Visit my GitHub profile (opens in new tab)"
-                    >
-                      <GithubIcon className="w-3.5 h-3.5" />
-                    </a>
-                  </div>
-                </div>
               </div>
             </ScrollReveal>
           </div>
@@ -163,12 +114,9 @@ export function ContactAndFooter() {
                     <span className="block text-xs font-mono uppercase tracking-[0.2em] text-[#D4AF37] font-medium">
                       Direct Email
                     </span>
-                    <a
-                      href={`mailto:${personal.email}`}
-                      className="text-[15px] sm:text-base font-mono text-[#FAF8F5] font-medium hover:text-[#D4AF37] transition-colors break-all"
-                    >
+                    <p className="text-[15px] sm:text-base font-mono text-[#FAF8F5] font-medium select-all break-all">
                       {personal.email}
-                    </a>
+                    </p>
                     <p className="text-xs sm:text-[13px] font-sans text-[#D4CDBC] font-normal leading-relaxed pt-1">
                       Direct channel for inquiries about web development, academic studies, or project collaborations.
                     </p>
