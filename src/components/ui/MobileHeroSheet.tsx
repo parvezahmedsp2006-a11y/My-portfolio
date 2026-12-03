@@ -64,24 +64,24 @@ export function MobileHeroSheet() {
           </span>
         </div>
 
-        {/* Crisp, High-Visibility Editorial Sans Name positioned cleanly in studio headroom */}
-        <div className="absolute top-[46px] min-[375px]:top-[52px] inset-x-3 min-[375px]:inset-x-4 z-20 pointer-events-none select-none">
+        {/* Crisp, High-Visibility Editorial Sans Name: Parvez (large) + Ahmed (small) */}
+        <div className="absolute top-[48px] min-[375px]:top-[52px] inset-x-3 min-[375px]:inset-x-4 z-20 pointer-events-none select-none">
           <h1
-            className="tracking-[-0.03em] leading-[0.9]"
+            className="tracking-[-0.03em] leading-[0.92]"
             style={{ fontFamily: "var(--font-sans)" }}
           >
             <span
-              className="block text-right pr-3 text-[clamp(1.6rem,7vw,2.2rem)] font-semibold text-[#F3E5AB]"
+              className="block text-center text-[clamp(2.95rem,15.5vw,4.6rem)] font-semibold bg-gradient-to-b from-[#FFFFFF] via-[#FAF8F5] to-[#D4CDBC] bg-clip-text text-transparent"
               style={{
-                textShadow: "0 2px 16px rgba(0,0,0,0.95), 0 1px 4px rgba(0,0,0,0.9)",
+                filter: "drop-shadow(0 6px 24px rgba(0,0,0,0.95)) drop-shadow(0 2px 6px rgba(0,0,0,0.9))",
               }}
             >
               {firstName}
             </span>
             <span
-              className="block text-center text-[clamp(3.15rem,16.5vw,4.9rem)] font-semibold bg-gradient-to-b from-[#FFFFFF] via-[#FAF8F5] to-[#D4CDBC] bg-clip-text text-transparent"
+              className="block text-right pr-3 min-[375px]:pr-4 text-[clamp(1.35rem,6.2vw,1.9rem)] font-semibold text-[#F3E5AB] mt-0.5"
               style={{
-                filter: "drop-shadow(0 6px 24px rgba(0,0,0,0.95)) drop-shadow(0 2px 6px rgba(0,0,0,0.9))",
+                textShadow: "0 2px 16px rgba(0,0,0,0.95), 0 1px 4px rgba(0,0,0,0.9)",
               }}
             >
               {lastName}
